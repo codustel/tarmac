@@ -9,6 +9,15 @@
 
 <p align="center"><a href="https://runtarmac.com/fr/"><strong>runtarmac.com</strong></a> · <a href="https://runtarmac.com/fr/installation/">Installation</a> · <a href="https://runtarmac.com/fr/fonctions/claude-code-codex/">Claude Code + Codex</a> · <a href="https://runtarmac.com/fr/tarifs/">Gratuit et Pro</a> · <a href="https://runtarmac.com/fr/blog/">Blog</a></p>
 
+<p align="center">
+  <a href="https://www.producthunt.com/products/tarmac-2?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-tarmac-2" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1335616&amp;theme=dark&amp;t=1795950588603">
+      <img alt="Tarmac - Claude Code, Codex and every local project in one app | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1335616&amp;theme=light&amp;t=1795950588603">
+    </picture>
+  </a>
+</p>
+
 <p align="center">Créé par <strong>Ismaël Belaaouad</strong> · Codustel — <a href="https://www.linkedin.com/in/codustel/">LinkedIn</a> · <a href="https://x.com/ismael_b_ai">X</a></p>
 
 <p align="center"><a href="README.md">English version</a></p>

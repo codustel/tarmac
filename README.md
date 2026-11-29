@@ -10,6 +10,15 @@
 <p align="center"><a href="https://runtarmac.com"><strong>runtarmac.com</strong></a> · <a href="https://runtarmac.com/install/">Install</a> · <a href="https://runtarmac.com/features/claude-code-codex/">Claude Code + Codex</a> · <a href="https://runtarmac.com/pricing/">Free and Pro</a> · <a href="https://runtarmac.com/blog/">Blog</a></p>
 
 <p align="center">
+  <a href="https://www.producthunt.com/products/tarmac-2?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-tarmac-2" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1335616&amp;theme=dark&amp;t=1795950588603">
+      <img alt="Tarmac - Claude Code, Codex and every local project in one app | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1335616&amp;theme=light&amp;t=1795950588603">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://www.npmjs.com/package/@codustel/tarmac"><img src="https://img.shields.io/npm/v/@codustel/tarmac" alt="npm version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-lightgrey" alt="macOS and Windows">
